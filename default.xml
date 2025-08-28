@@ -1,0 +1,7 @@
+<manifest>
+  <remote name="github" fetch="https://github.com/seongwon-bae/" />
+  <default revision="main" remote="github" sync-j="4" />
+
+  <project name="test-repo-1" path="repo1" />
+  <project name="test-repo-2" path="repo2" />
+</manifest>
